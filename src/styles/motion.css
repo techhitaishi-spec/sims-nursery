@@ -17,8 +17,8 @@
   [data-enter] { animation: 1.1s var(--ease) 0.15s backwards; } [data-enter="left"] { animation-name: from-left; } [data-enter="right"] { animation-name: from-right; animation-delay: 0.3s; } [data-enter="top"] { animation-name: from-top; } [data-enter="bottom"] { animation-name: from-bottom; animation-delay: 0.4s; } [data-enter="zoom"] img { animation: zoom-in 2.2s var(--ease); }
   .page-hero-photo[data-enter="left"], .page-hero-photo[data-enter="right"] { animation-duration: 1.3s; animation-delay: 0s; }
 
-  .shield { animation: shield-in 1.5s var(--ease) 0.1s backwards; } .shield-view > [data-now] img { animation: drift 7s ease-out both; } .shield-view > :nth-child(even)[data-now] img { animation-name: drift-back; } .shield-shine { background: linear-gradient(105deg, transparent 42%, rgb(255 246 214 / 0.55) 50%, transparent 58%); animation: shine 5.5s ease-in-out 1.6s infinite; }
-  .hero-ring { animation: ring-in 1.8s var(--ease) backwards; } .ring-words { animation: spin 70s linear infinite; } .ring-ticks { animation: spin 110s linear infinite reverse; } .hero-motto { animation: from-bottom 1s var(--ease) 0.6s backwards; } .hero-motto[data-playing] [aria-pressed="true"]::after { animation: fill 5.5s linear; }
+  .hero-frame { animation: frame-in 1.4s var(--ease) 0.1s backwards; } .hero-view > [data-now] img { animation: drift 7s ease-out both; } .hero-view > :nth-child(even)[data-now] img { animation-name: drift-back; } .hero-shine { background: linear-gradient(105deg, transparent 42%, rgb(255 246 214 / 0.3) 50%, transparent 58%); animation: shine 5.5s ease-in-out 1.6s infinite; }
+  .hero-motto { animation: from-bottom 1s var(--ease) 0.6s backwards; } .hero-motto[data-playing] [aria-pressed="true"]::after { animation: fill 5.5s linear; }
   .dust i { animation: rise calc(9s + var(--i) * 0.7s) linear calc(var(--i) * -1.9s) infinite; } .hero-sims, .hero-name, .brand b, .brand small { animation: gleam 7s ease-in-out infinite alternate; } .hero-sims[data-enter] { animation: from-top 1.1s var(--ease) 0.15s backwards, gleam 7s ease-in-out infinite alternate; } .hero-name[data-enter] { animation: from-left 1.1s var(--ease) 0.3s backwards, gleam 7s ease-in-out infinite alternate; }
   .motto-run > div { animation: slide 46s linear infinite; } @media (min-width: 1001px) { .foil { background-size: 200% 100%; animation: foil-move 14s ease-in-out infinite alternate; } }
   .b-crest::before { animation: spin 60s linear infinite; } .b-photo::before { animation: breathe 7s ease-in-out infinite alternate; }
@@ -49,8 +49,7 @@
 @keyframes lift { to { transform: translateY(-101%); } }
 @keyframes drop { to { transform: translateY(101%); } }
 @keyframes drift-back { from { scale: 1.12; translate: -1.5% 0; } to { scale: 1.02; translate: 0 0; } }
-@keyframes shield-in { from { opacity: 0; translate: 0 -40%; scale: 0.8; } }
-@keyframes ring-in { from { opacity: 0; scale: 1.5; rotate: -40deg; } }
+@keyframes frame-in { from { opacity: 0; translate: 18% 0; } }
 @keyframes shine { 0%, 55% { opacity: 1; transform: translateX(-75%); } 90%, 100% { opacity: 1; transform: translateX(75%); } }
 @keyframes fill { from { transform: scaleX(0); } }
 @keyframes rise { 0% { opacity: 0; transform: translateY(60px); } 30% { opacity: 0.7; } 100% { opacity: 0; transform: translate(26px, -170px); } }

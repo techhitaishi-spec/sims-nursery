@@ -30,7 +30,7 @@ export default function Home() {
   return (
     <>
       <HomeHero
-        shots={shots.map((x, i) => ({ word: x.word, name: x.name, photo: <Photo slug={x.photo} focus={x.focus} priority={i === 0} sizes="(max-width: 1000px) 120vw, 60vw" /> }))}
+        shots={shots.map((x, i) => ({ word: x.word, name: x.name, photo: <Photo slug={x.photo} focus={x.focus} priority={i === 0} sizes="(max-width: 1000px) 100vw, 58vw" /> }))}
         heading={<><h1><span className="hero-sims" data-enter="top">SIMS</span> <span className="hero-name" data-enter="left">College of Nursing</span></h1><p className="hero-line" data-enter="left">Where care becomes a calling</p></>}
       >
         <p className="hero-text" data-enter="bottom">B.Sc Nursing and GNM in Guntur, taught by hand and by heart.</p>
