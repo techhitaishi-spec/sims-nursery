@@ -1,16 +1,11 @@
 :root {
   --green-950: #061a0f; --green-900: #082415; --green-800: #0f3d24; --green-700: #165231;
   --gold: #d2ac58; --gold-light: #f0dc9e; --gold-soft: #e6c87e; --gold-deep: #967227; --bronze: #8a5422;
-  --espresso-950: #170d07; --espresso-900: #21130b; --espresso-800: #301c10; --espresso-700: #472b19;
-  --paper: #fbf7ee; --cream: #f3e9d3; --line: #dfcfa9; --ink: #24160d; --ink-soft: #55432f;
-  /* Gold leaf: one gradient for dark grounds, a deeper one that stays readable on ivory, and the foil surface itself. */
-  --foil: linear-gradient(100deg, #fdf3cf 0%, #e6c273 26%, #c8973c 48%, #f6e2a4 68%, #d2a349 100%);
-  --foil-deep: linear-gradient(100deg, #7d5514 0%, #a87722 40%, #865b17 62%, #a06f1e 100%);
-  --foil-surface: linear-gradient(112deg, #c69743 0%, #ecd28d 22%, #d3a951 42%, #f5e3ab 60%, #cf9f45 82%, #e4c37a 100%);
-  --lattice: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' fill='none' stroke='%23d2ac58'%3E%3Cpath d='M36 0C36 20 20 36 0 36C20 36 36 52 36 72C36 52 52 36 72 36C52 36 36 20 36 0Z'/%3E%3Cpath fill='%23d2ac58' stroke='none' d='m0 -5 1.4 3.6L5 0 1.4 1.4 0 5-1.4 1.4-5 0-1.4-1.4ZM36 31l1.4 3.6L41 36l-3.6 1.4L36 41l-1.4-3.6L31 36l3.6-1.4ZM72 -5l1.4 3.6L77 0l-3.6 1.4L72 5l-1.4-3.6L67 0l3.6-1.4ZM0 67l1.4 3.6L5 72l-3.6 1.4L0 77l-1.4-3.6L-5 72l3.6-1.4ZM72 67l1.4 3.6L77 72l-3.6 1.4L72 77l-1.4-3.6L67 72l3.6-1.4Z'/%3E%3C/svg%3E");
+  --brown: #45281a; --brown-deep: #2c180f;
+  --paper: #faf8f3; --cream: #f3ecdd; --line: #dfd3b8; --ink: #14251c; --ink-soft: #3b4d41;
   --display: var(--font-display), "Times New Roman", serif; --body: var(--font-body), system-ui, sans-serif;
   --pad: clamp(1.15rem, 4vw, 3rem); --gap: clamp(1.25rem, 3vw, 2.5rem); --section: clamp(4.5rem, 9vw, 8rem);
-  --ease: cubic-bezier(0.16, 1, 0.3, 1); --header: 72px; --radius: 3px; --leaf: 26px; --leaf-sm: 9px;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1); --header: 72px; --radius: 4px; --leaf: 4px 34px 4px 34px; --leaf-sm: 3px 16px 3px 16px;
 }
 *, *::before, *::after { box-sizing: border-box; }
 * { margin: 0; }
@@ -24,32 +19,22 @@ ul, ol { list-style: none; padding: 0; }
 a { color: inherit; text-decoration: none; }
 button, input, select, textarea { font: inherit; color: inherit; }
 button { background: none; border: 0; padding: 0; cursor: pointer; }
-/* A low optical size keeps the fine strokes of Bodoni readable at every scale. */
-body { font-variation-settings: "opsz" 11; }
-h1, h2, h3 { font-family: var(--display); font-weight: 560; line-height: 1.08; text-wrap: balance; }
-h1, h2 { letter-spacing: -0.012em; }
-h2 { font-size: clamp(2.2rem, 4.7vw, 3.9rem); }
-h3 { font-size: clamp(1.4rem, 2vw, 1.75rem); line-height: 1.2; font-weight: 620; }
-em, .gilt { font-style: normal; color: var(--bronze); background: var(--foil-deep); background-clip: text; -webkit-text-fill-color: transparent; padding-block: 0.06em 0.16em; }
+h1, h2, h3 { font-family: var(--display); font-weight: 600; line-height: 1.04; text-wrap: balance; }
+h1, h2 { letter-spacing: -0.018em; } h3 { letter-spacing: -0.01em; }
+h2 { font-size: clamp(2.15rem, 4.6vw, 3.6rem); }
+h3 { font-size: clamp(1.4rem, 2vw, 1.7rem); line-height: 1.18; }
+em { font-style: normal; font-weight: 400; color: var(--bronze); }
 p { text-wrap: pretty; }
 strong { font-weight: 650; }
 ::selection { background: rgb(210 172 88 / 0.35); }
 :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 3px; }
 .wrap { width: 100%; max-width: 1320px; margin-inline: auto; padding-inline: var(--pad); }
 .section { position: relative; padding-block: var(--section); }
-.dark, .brown { isolation: isolate; color: #eee4d0; --ink-soft: #d3c7ae; --line: rgb(210 172 88 / 0.34); }
-.dark { background: radial-gradient(90% 80% at 85% 0%, #1b5433 0%, transparent 60%), linear-gradient(180deg, #0d3320, #071d11); }
-.brown { background: radial-gradient(80% 90% at 10% 100%, #5d3a22 0%, transparent 62%), linear-gradient(180deg, var(--espresso-800), var(--espresso-950)); }
-.dark::before, .brown::before, .cream::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--lattice); opacity: 0.075; pointer-events: none; }
-.cream { isolation: isolate; } .cream::before { opacity: 0.2; }
-.dark, .brown, .cream { border-block: 1px solid rgb(210 172 88 / 0.5); }
-.dark em, .brown em, .gilt-light { color: var(--gold-soft); background-image: var(--foil); }
+.dark, .brown { color: #e9e4d6; background: var(--green-900); --ink-soft: #c4cfc4; --line: rgb(210 172 88 / 0.28); }
+.dark { background: radial-gradient(90% 80% at 85% 0%, #17512f 0%, transparent 60%), linear-gradient(180deg, var(--green-800), var(--green-900)); }
+.brown { background: radial-gradient(80% 90% at 10% 100%, #5b3723 0%, transparent 60%), linear-gradient(180deg, var(--brown), var(--brown-deep)); --ink-soft: #dccdbb; }
+.dark em, .brown em { color: var(--gold-soft); }
 .dark h2, .dark h3, .brown h2, .brown h3 { color: var(--paper); }
-.foil { position: relative; isolation: isolate; color: var(--espresso-900); background: var(--foil-surface); --ink-soft: #3d2614; }
-.foil::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--lattice); filter: brightness(0.25); opacity: 0.1; pointer-events: none; }
-.foil em { color: var(--espresso-800); background: none; -webkit-text-fill-color: currentColor; }
-/* Scooped corners, like an engraved plaque. Browsers without corner-shape show round corners. */
-.btn, .tile, .deck article, .deck article > div, .program-card, .program-row-photo, .scene-photo, .scene-copy, .frame-view, .frame::before, .journey-photo, .activity-trio img, .trio-door, .contact-place, .form, .documents, .course-intro dl, .years, .practicals article, .story li, .spots-photo, .team figure, .award, .award::after, .founder-photo, .founder-photo img, .founder-photo::after, .page-hero-frame, .header, .menu, .mosaic button, .tabs button, .aim-photo, .foil-frame { corner-shape: scoop; }
 .cream { background: var(--cream); }
 .row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.85rem; }
 .center { text-align: center; } .center .btn { margin-top: 2.5rem; }

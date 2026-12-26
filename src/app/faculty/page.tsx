@@ -8,7 +8,8 @@ const team = [
   { photo: "faculty/faculty-desk-01", focus: "42% 40%", title: "Academic guidance", text: "Teachers keep their doors open for doubts, records and exam preparation." },
   { photo: "faculty/faculty-balcony", focus: "55% 40%", title: "Mentoring", text: "Students are known by name and supported through their first years." },
   { photo: "mch-lab/pelvis-model-07", focus: "48% 40%", title: "Maternal health", text: "Midwifery is taught with models in hand, one landmark at a time." },
-  { photo: "lecture-halls/written-work-02", focus: "38% 40%", title: "Classroom guidance", text: "Lecturers walk the rows and check work while it is being written." },
+  { photo: "child-health-lab/newborn-assessment-04", focus: "62% 40%", title: "Newborn care", text: "Demonstrations are slow, close and repeated." },
+  { photo: "lecture-halls/infection-control-01", focus: "45% 30%", title: "Infection control", text: "Safety habits are taught early and revisited often." },
 ];
 
 export default function Faculty() {
@@ -21,7 +22,7 @@ export default function Faculty() {
       </div></section>
       <section className="section dark"><Crosses /><div className="wrap">
         <Heading title="The teaching" em="team at work" text="Our faculty in the offices, labs and lecture halls where students meet them." />
-        <ul className="team">{team.map((t, i) => <li key={t.title} data-reveal={(["left", "top", "bottom", "right"] as const)[i]} style={vars({ "--d": `${i * 80}ms` })}><figure><Photo slug={t.photo} focus={t.focus} sizes="(max-width: 1000px) 300px, 24vw" /></figure><div><h3>{t.title}</h3><p>{t.text}</p></div></li>)}</ul>
+        <ul className="team">{team.map((t, i) => <li key={t.title} data-reveal={(["left", "top", "bottom", "top", "right"] as const)[i]} style={vars({ "--d": `${i * 80}ms` })}><figure><Photo slug={t.photo} focus={t.focus} sizes="(max-width: 1000px) 300px, 24vw" /></figure><div><h3>{t.title}</h3><p>{t.text}</p></div></li>)}</ul>
       </div></section>
       <ApplyBand title="Learn from" em="people who care" />
     </>

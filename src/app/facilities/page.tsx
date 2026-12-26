@@ -28,13 +28,13 @@ export default function Facilities() {
         ]}><Photo slug="mch-lab/ward-02" sizes="(max-width: 900px) 100vw, 64vw" /></Hotspots>
       </div></section>
       <section className="section dark facility-pair"><Crosses /><div className="wrap">
-        <article id="newborn-care"><Frame slug="child-health-lab/newborn-assessment-05" sizes="(max-width: 900px) 100vw, 55vw" from="left" /><div data-reveal="right"><h2>Newborn care <em>practice</em></h2><p>A demonstration table with a newborn manikin, weighing scale and instruments. Small groups learn to lift, weigh, measure and wrap.</p></div></article>
+        <article id="newborn-care"><Frame slug="child-health-lab/newborn-handling" sizes="(max-width: 900px) 100vw, 55vw" from="left" /><div data-reveal="right"><h2>Newborn care <em>practice</em></h2><p>A demonstration table with a newborn manikin, weighing scale and instruments. Small groups learn to lift, weigh, measure and wrap.</p></div></article>
         <article id="child-health" className="is-flipped"><Frame slug="child-health-lab/ward" sizes="(max-width: 900px) 100vw, 55vw" from="right" /><div data-reveal="left"><h2>Child health <em>room</em></h2><p>Cots and paediatric manikins, with growth milestones, newborn reflexes and the national immunisation schedule displayed for reference.</p></div></article>
       </div></section>
       <section className="section halls" id="lecture-halls"><div className="wrap">
         <Heading title="Lecture halls with" em="room to think" center from="top" />
         <div className="halls-grid">
-          {["lecture-halls/projector-session", "lecture-halls/written-work-06"].map((slug, i) => <Frame key={slug} slug={slug} sizes="(max-width: 800px) 100vw, 48vw" from={i ? "right" : "left"} caption={["Projector teaching", "Supervised written work"][i]} />)}
+          {["lecture-halls/projector-session", "lecture-halls/infection-control-02", "lecture-halls/written-work-06"].map((slug, i) => <Frame key={slug} slug={slug} sizes="(max-width: 800px) 100vw, 40vw" from={(["left", "top", "right"] as const)[i]} delay={i * 100} caption={["Projector teaching", "Blackboard lectures", "Supervised written work"][i]} />)}
         </div>
       </div></section>
       <section className="section cream"><div className="wrap">

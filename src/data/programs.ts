@@ -1,13 +1,13 @@
 export type Program = {
   slug: string; name: string; short: string; award: string; years: number; duration: string; eligibility: string;
-  photo: string; rowPhoto: string; heroPhoto: string; lead: string; about: string[]; stages: { title: string; subjects: string[] }[]; paths: string[];
+  photo: string; heroPhoto: string; lead: string; about: string[]; stages: { title: string; subjects: string[] }[]; paths: string[];
 };
 
 export const programs: Program[] = [
   {
     slug: "bsc-nursing", name: "B.Sc Nursing", short: "B.Sc Nursing", award: "Bachelor's degree", years: 4, duration: "4 years",
     eligibility: "10+2 with Science (PCB) and English",
-    photo: "mch-lab/pelvis-model-04", rowPhoto: "mch-lab/pelvis-model-06", heroPhoto: "mch-lab/pelvis-model-03",
+    photo: "mch-lab/palpation-01", heroPhoto: "mch-lab/circle-02",
     lead: "A four-year degree that takes you from the science of the body to confident bedside care.",
     about: [
       "The B.Sc Nursing degree builds a complete professional nurse: someone who understands why a treatment works, can carry it out safely, and can explain it to a worried family.",
@@ -24,7 +24,7 @@ export const programs: Program[] = [
   {
     slug: "gnm", name: "General Nursing & Midwifery", short: "GNM", award: "Diploma", years: 3, duration: "3 years",
     eligibility: "10+2 in any stream (Science preferred)",
-    photo: "mch-lab/fetal-skull-02", rowPhoto: "child-health-lab/newborn-assessment-03", heroPhoto: "child-health-lab/newborn-assessment-04",
+    photo: "child-health-lab/newborn-measuring", heroPhoto: "child-health-lab/newborn-handling",
     lead: "A three-year diploma centred on practical nursing and midwifery skills.",
     about: [
       "GNM is a direct route into nursing. It is open to students from any 10+2 stream and concentrates on the skills a ward uses every day.",

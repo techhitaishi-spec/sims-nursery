@@ -11,23 +11,13 @@ if (!source) {
 }
 const root = path.resolve(import.meta.dirname, "..");
 const catalog = JSON.parse(await readFile(path.join(root, "src/data/photo-catalog.json"), "utf8"));
-const manifestFile = path.join(root, "src/data/photo-manifest.json");
-const before = JSON.parse(await readFile(manifestFile, "utf8").catch(() => "{}"));
 const manifest = {};
 const exists = (file) => access(file).then(() => true, () => false);
 
 async function convert({ file, slug, hero }) {
-  const names = ["JPG", "jpg", "png"].map((ext) => path.join(source, `${file}.${ext}`));
-  const found = (await Promise.all(names.map(exists))).indexOf(true);
-  // A photo whose original is not in this folder keeps the web copies it already has.
-  if (found < 0) {
-    if (!before[slug]) throw new Error(`No original found for ${slug} (${file})`);
-    manifest[slug] = before[slug];
-    return;
-  }
-  const original = await readFile(names[found]);
+  const original = await readFile(path.join(source, `${file}.JPG`));
   // One decode at reduced size, then every variant is made from that copy.
-  const { data, info } = await sharp(original).rotate().resize({ width: 2400, height: 2400, fit: "inside", withoutEnlargement: true })
+  const { data, info } = await sharp(original).rotate().resize({ width: 2400, height: 2400, fit: "inside" })
     .raw().toBuffer({ resolveWithObject: true });
   const base = () => sharp(data, { raw: { width: info.width, height: info.height, channels: info.channels } });
   const widths = [640, 1080, 1600, ...(hero ? [2400] : [])].filter((w) => w <= info.width);
@@ -46,5 +36,5 @@ await Promise.all(Array.from({ length: 4 }, async () => {
   for (let item = queue.shift(); item; item = queue.shift()) await convert(item);
 }));
 const ordered = Object.fromEntries(catalog.map(({ slug }) => [slug, manifest[slug]]));
-await writeFile(manifestFile, JSON.stringify(ordered, null, 1) + "\n");
+await writeFile(path.join(root, "src/data/photo-manifest.json"), JSON.stringify(ordered, null, 1) + "\n");
 console.log(`${catalog.length} photos written`);
