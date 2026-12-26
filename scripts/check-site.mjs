@@ -1,4 +1,5 @@
-// Crawls a running copy of the site and checks every page, internal link, #anchor and photo.
+// Crawls a running copy of the site and checks every page, internal link, #anchor and photo,
+// and that no photo is used twice outside the Gallery page.
 // Usage: npm run test:site -- http://localhost:3000
 const base = (process.argv[2] || "http://localhost:3000").replace(/\/$/, "");
 const pages = new Map();
@@ -27,9 +28,15 @@ while (queue.length) {
 }
 for (const [from, to, hash] of links) if (hash && !pages.get(to)?.includes(`id="${hash}"`)) problems.push(`${from} links to missing ${to}#${hash}`);
 await Promise.all([...assets].map(async (file) => { const r = await fetch(base + file, { method: "HEAD" }); if (!r.ok) problems.push(`${r.status} ${file}`); }));
+const usedOn = new Map();
+for (const [path, html] of pages) {
+  if (path === "/gallery") continue;
+  for (const [, slug] of html.matchAll(/<img[^>]*\ssrc="\/images\/([\w/-]+)-\d+\.webp"/g)) usedOn.set(slug, [...(usedOn.get(slug) ?? []), path]);
+}
+for (const [slug, where] of usedOn) if (where.length > 1) problems.push(`Repeated photo ${slug}: ${where.join(", ")}`);
 const lost = await fetch(`${base}/this-page-does-not-exist`);
 if (lost.status !== 404) problems.push(`Unknown pages answer ${lost.status}, expected 404`);
 
-console.log(`${pages.size} pages, ${links.length} links, ${assets.size} photo files checked`);
+console.log(`${pages.size} pages, ${links.length} links, ${assets.size} photo files, ${usedOn.size} photos in pages checked`);
 if (problems.length) { console.error(problems.join("\n")); process.exit(1); }
 console.log("No problems found");

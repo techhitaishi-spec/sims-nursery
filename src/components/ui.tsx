@@ -16,6 +16,23 @@ export function Pulse({ className = "", loop = false }: { className?: string; lo
   );
 }
 
+/** The SIMS seal: a gold notary stamp around the official crest. It lands on the page when it scrolls into view. */
+export function Seal({ className = "" }: { className?: string }) {
+  const edge = Array.from({ length: 96 }, (_, i) => { const r = i % 2 ? 117 : 109, a = (i * Math.PI) / 48; return `${(120 + r * Math.sin(a)).toFixed(1)},${(120 - r * Math.cos(a)).toFixed(1)}`; }).join(" ");
+  return (
+    <svg className={`seal ${className}`} viewBox="0 0 240 240" aria-hidden="true">
+      <defs>
+        <linearGradient id="seal-gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#fbeec2" /><stop offset=".3" stopColor="#d9b25c" /><stop offset=".52" stopColor="#f3dc9b" /><stop offset=".78" stopColor="#b98932" /><stop offset="1" stopColor="#ecd18b" /></linearGradient>
+        <path id="seal-path" d="M120 41a79 79 0 1 1-.1 0" />
+      </defs>
+      <polygon points={edge} fill="url(#seal-gold)" stroke="#8a6322" strokeWidth="1.5" strokeLinejoin="round" />
+      <circle cx="120" cy="120" r="100" fill="none" stroke="#7a5518" strokeWidth="1.4" /><circle cx="120" cy="120" r="70" fill="#21130b" stroke="#7a5518" strokeWidth="3" /><circle cx="120" cy="120" r="64" fill="none" stroke="#d9b25c" strokeWidth="1" />
+      <text className="seal-text" textLength="488"><textPath href="#seal-path">SIMS COLLEGE OF NURSING ★ GUNTUR ★ </textPath></text>
+      <image href="/sims-crest.webp" x="81" y="68" width="78" height="104" />
+    </svg>
+  );
+}
+
 export function Heading({ title, em, text, from = "left", as: Tag = "h2", center }: {
   title: string; em?: string; text?: string; from?: "left" | "right" | "top"; as?: "h1" | "h2"; center?: boolean;
 }) {
@@ -27,7 +44,7 @@ export function Heading({ title, em, text, from = "left", as: Tag = "h2", center
   );
 }
 
-export function Button({ href, children, tone = "gold", icon = "arrow" }: { href: string; children: ReactNode; tone?: "gold" | "green" | "ghost" | "line"; icon?: IconName }) {
+export function Button({ href, children, tone = "gold", icon = "arrow" }: { href: string; children: ReactNode; tone?: "gold" | "green" | "dark" | "ghost" | "line"; icon?: IconName }) {
   const body = <><span>{children}</span><Icon name={icon} size={18} /></>;
   const external = /^(https?:|tel:|mailto:)/.test(href);
   if (!external) return <Link className={`btn btn-${tone}`} href={href}>{body}</Link>;
@@ -67,6 +84,7 @@ export function PageHero({ title, em, text, photo, focus, layout = "split", crum
         <h1 data-enter={layout === "mirror" ? "right" : "left"}>{title} <em>{em}</em></h1>
         <p data-enter="bottom">{text}</p>
       </div>
+      <i className="page-hero-frame" aria-hidden="true" />
       <Pulse loop className="page-hero-pulse" />
     </section>
   );
@@ -74,11 +92,10 @@ export function PageHero({ title, em, text, photo, focus, layout = "split", crum
 
 export function ApplyBand({ title = "Begin your nursing journey", em = "with SIMS" }: { title?: string; em?: string }) {
   return (
-    <section className="apply-band">
-      <Crosses />
+    <section className="apply-band foil">
       <div className="wrap apply-band-in">
         <h2 data-reveal="left">{title} <em>{em}</em></h2>
-        <div className="row" data-reveal="right"><Button href="/admissions#enquiry">Start an enquiry</Button><Button href="/contact" tone="ghost" icon="pin">Visit or call us</Button></div>
+        <div className="row" data-reveal="right"><Button href="/admissions#enquiry" tone="dark">Start an enquiry</Button><Button href="/contact" tone="line" icon="pin">Visit or call us</Button></div>
       </div>
     </section>
   );

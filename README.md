@@ -50,7 +50,7 @@ Social icons stay hidden until real profile links are added to `src/data/site.ts
 
 ## Photos
 
-`public/images` holds web-sized copies of the college photographs, in up to four widths each. The camera originals are not stored here. To add photos, list them in `src/data/photo-catalog.json`, then run:
+`public/images` holds web-sized copies of the college photographs, in up to four widths each. The camera originals are not stored here. Outside the Gallery page, each photo is used only once; `npm run test:site` reports any repeat. Look-alike shots carry `"gallery": false` in the catalog so the Gallery does not show them. To add photos, list them in `src/data/photo-catalog.json`, then run:
 
 ```bash
 npm run photos -- /path/to/originals

@@ -10,7 +10,7 @@ import "@/styles/components.css";
 import "@/styles/pages.css";
 import "@/styles/motion.css";
 
-const display = localFont({ src: "./fonts/bricolage-grotesque-latin-wght-normal.woff2", weight: "200 800", variable: "--font-display", display: "swap", declarations: [{ prop: "size-adjust", value: "84%" }] });
+const display = localFont({ src: "./fonts/bodoni-moda-latin-opsz-normal.woff2", weight: "400 900", variable: "--font-display", display: "swap" });
 const body = localFont({ src: "./fonts/plus-jakarta-sans-latin-wght-normal.woff2", weight: "200 800", variable: "--font-body", display: "swap" });
 
 export const metadata: Metadata = {
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   openGraph: { type: "website", siteName: site.name, locale: "en_IN" },
   twitter: { card: "summary_large_image" },
 };
-export const viewport: Viewport = { themeColor: "#0F3D24" };
+export const viewport: Viewport = { themeColor: "#21130b" };
 
 const schema = {
   "@context": "https://schema.org", "@type": "CollegeOrUniversity", name: site.name, url: siteUrl, email: site.email, telephone: site.phone.label,

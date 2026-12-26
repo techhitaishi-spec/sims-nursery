@@ -6,18 +6,17 @@ import { site } from "@/data/site";
 export const metadata: Metadata = { title: "Activities & Events", description: "Practical sessions, community health camps and milestones for nursing students at SIMS in Guntur.", alternates: { canonical: "/activities" } };
 
 const practicals = [
-  { title: "Antenatal examination", text: "Students watch, then practise, abdominal palpation on a training manikin.", photo: "mch-lab/palpation-02" },
+  { title: "Antenatal examination", text: "Students watch, then practise, abdominal palpation on a training manikin.", photo: "mch-lab/palpation-01" },
   { title: "Pelvis and fetal skull", text: "Models show how a baby moves through birth, and what a midwife checks at each stage.", photo: "mch-lab/fetal-skull-01" },
-  { title: "Newborn weighing", text: "Handling, weighing and wrapping a newborn safely.", photo: "child-health-lab/newborn-weighing" },
-  { title: "Newborn measurements", text: "Head, chest and length, measured and recorded with a partner.", photo: "child-health-lab/newborn-assessment-01" },
-  { title: "Infection control class", text: "Hand hygiene, safe practice and why each step matters.", photo: "lecture-halls/infection-control-03" },
+  { title: "Newborn weighing and measuring", text: "Handling, weighing and wrapping a newborn safely, then recording head, chest and length with a partner.", photo: "child-health-lab/newborn-weighing" },
+  { title: "Infection control class", text: "Hand hygiene, safe practice and why each step matters.", photo: "lecture-halls/infection-control-02" },
   { title: "Class discussion", text: "Students stand, answer and defend their thinking.", photo: "lecture-halls/class-discussion-03" },
 ];
 
 export default function Activities() {
   return (
     <>
-      <PageHero layout="mirror" crumb={[{ label: "Activities & Events" }]} title="Hands busy," em="minds open" text="Most of nursing is learned by doing. Here is what that looks like." photo="mch-lab/palpation-01" />
+      <PageHero layout="mirror" crumb={[{ label: "Activities & Events" }]} title="Hands busy," em="minds open" text="Most of nursing is learned by doing. Here is what that looks like." photo="mch-lab/pelvis-model-02" focus="50% 40%" />
       <section className="section"><div className="wrap">
         <Heading title="In the" em="practical room" text="Regular sessions photographed on our campus." />
         <div className="practicals">{practicals.map((p, i) => <article key={p.title} data-reveal={i % 2 ? "right" : "left"} style={vars({ "--d": `${(i % 3) * 70}ms` })}><Photo slug={p.photo} sizes="(max-width: 700px) 100vw, 50vw" /><div><h3>{p.title}</h3><p>{p.text}</p></div></article>)}</div>

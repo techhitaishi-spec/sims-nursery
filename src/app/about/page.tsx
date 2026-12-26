@@ -15,7 +15,7 @@ const story = [
 export default function About() {
   return (
     <>
-      <PageHero crumb={[{ label: "About the College" }]} title="Nursing is where" em="SIMS healthcare began" text="A college with a founder's belief at its centre: educating people is how you build a nation." photo="campus/sims-sign" />
+      <PageHero crumb={[{ label: "About the College" }]} title="Nursing is where" em="SIMS healthcare began" text="A college with a founder's belief at its centre: educating people is how you build a nation." photo="mch-lab/pelvis-model-01" />
       <section className="section"><div className="wrap about-intro">
         <blockquote data-reveal="left">“A man who thinks of a week raises grass. A man who thinks of a year plants trees. A man who thinks of generations establishes educational institutions.”<footer>Late Ln. B. R. Prasad, Founder, {site.group}</footer></blockquote>
         <div data-reveal="right"><p>SIMS College of Nursing is part of the SIMS Group of Institutions in Mangaldas Nagar, Guntur. We offer B.Sc Nursing and General Nursing & Midwifery (GNM).</p><p>Our approach is simple. Teach the science clearly, show each skill properly, and give students enough practice to be calm when a patient needs them.</p><Button href="/learning-environment" tone="green">See how we teach</Button></div>
@@ -30,15 +30,15 @@ export default function About() {
         <div className="aim aim-mission" data-reveal="right"><h2>Our mission</h2><p>To deliver outcome-based education supported by modern laboratories, clinical partnerships, dedicated faculty mentorship, and ethical values that empower every learner.</p></div>
       </div></section>
       <Pulse className="divider-pulse" />
-      <section className="section about-lead"><div className="wrap">
+      <section className="section about-lead" id="leadership"><div className="wrap">
         <div>
           <Heading title="Guiding the" em="institution" />
           <ul className="people-list">
-            {[["Dr. B. Siva Sireesha", "Secretary & Correspondent"], ["Bheemanadham Bharath Reddy", "Director & Managing Director"], ["Dr. Meri Pouleena Thirumala Reddy", "Principal, SIMS College of Nursing"], ["V. S. Srinivasan", "Professor cum Vice Principal"]].map(([n, r], i) => <li key={n} data-reveal="left" style={vars({ "--d": `${i * 80}ms` })}><b>{n}</b><span>{r}</span></li>)}
+            {[["Dr. B. Siva Sireesha", "Founder, Secretary & Correspondent"], ["Bheemanadham Bharath Reddy", "Director & Managing Director"], ["Dr. Meri Pouleena Thirumala Reddy", "Principal, SIMS College of Nursing"], ["V. S. Srinivasan", "Professor cum Vice Principal"]].map(([n, r], i) => <li key={n} data-reveal="left" style={vars({ "--d": `${i * 80}ms` })}><b>{n}</b><span>{r}</span></li>)}
           </ul>
           <Button href="/faculty" tone="green" icon="users">Meet the faculty</Button>
         </div>
-        <Frame slug="leadership/principal-standing" sizes="(max-width: 900px) 100vw, 50vw" from="right" focus="60% 30%" />
+        <Frame slug="leadership/principal-at-sign" sizes="(max-width: 900px) 100vw, 50vw" from="right" focus="50% 40%" />
       </div></section>
       <section className="section cream recognitions"><div className="wrap">
         <Heading title="Recognition and" em="affiliation" center from="top" text="Our nursing programs are recognised by INC and APNMC. The SIMS Group is affiliated to Dr. NTR University of Health Sciences." />

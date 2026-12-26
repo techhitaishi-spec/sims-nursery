@@ -9,11 +9,11 @@ export const metadata: Metadata = { title: "Nursing Programs", description: "Com
 export default function Programs() {
   return (
     <>
-      <PageHero layout="wide" crumb={[{ label: "Programs" }]} title="Choose the course" em="that fits you" text="Two recognised nursing programs, one shared standard of care." photo="lecture-halls/projector-session" />
+      <PageHero layout="wide" crumb={[{ label: "Programs" }]} title="Choose the course" em="that fits you" text="Two recognised nursing programs, one shared standard of care." photo="lecture-halls/written-work-01" />
       <section className="section"><div className="wrap program-rows">
         {programs.map((p, i) => (
           <article key={p.slug} className={i % 2 ? "is-flipped" : ""}>
-            <div className="program-row-photo" data-reveal={i % 2 ? "right" : "left"} data-tilt><Photo slug={p.photo} sizes="(max-width: 900px) 100vw, 55vw" /><b className="program-years">{p.years}<small>years</small></b></div>
+            <div className="program-row-photo" data-reveal={i % 2 ? "right" : "left"} data-tilt><Photo slug={p.rowPhoto} sizes="(max-width: 900px) 100vw, 55vw" /><b className="program-years">{p.years}<small>years</small></b></div>
             <div className="program-row-copy" data-reveal={i % 2 ? "left" : "right"}><h2>{p.name}</h2><p>{p.about[0]}</p><dl><div><dt>Award</dt><dd>{p.award}</dd></div><div><dt>Eligibility</dt><dd>{p.eligibility}</dd></div></dl><Button href={`/programs/${p.slug}`} tone="green">Course details</Button></div>
           </article>
         ))}

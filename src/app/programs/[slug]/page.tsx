@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Icon } from "@/components/Icon";
-import { ApplyBand, Button, Crosses, Frame, Heading, PageHero, vars } from "@/components/ui";
+import { ApplyBand, Button, Crosses, Heading, PageHero, Seal, vars } from "@/components/ui";
 import { programs } from "@/data/programs";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -32,7 +32,7 @@ export default async function ProgramPage({ params }: Props) {
         <ol className="years" style={vars({ "--n": p.stages.length })}>{p.stages.map((s, i) => <li key={s.title} data-reveal={i % 2 ? "bottom" : "top"} style={vars({ "--d": `${i * 110}ms` })}><h3>{s.title}</h3><ul>{s.subjects.map((x) => <li key={x}>{x}</li>)}</ul></li>)}</ol>
       </div></section>
       <section className="section"><div className="wrap course-paths">
-        <Frame slug={slug === "gnm" ? "child-health-lab/newborn-assessment-04" : "mch-lab/pelvis-model-04"} sizes="(max-width: 900px) 100vw, 50vw" from="left" />
+        <div className="award" data-reveal="left"><Seal /><b>{p.years} years</b><span>{p.name}</span><small>{p.award}</small></div>
         <div><Heading title="Where it can" em="take you" from="right" /><ul className="ticks">{p.paths.map((x, i) => <li key={x} data-reveal="right" style={vars({ "--d": `${i * 80}ms` })}><Icon name="check" />{x}</li>)}</ul><div className="row"><Button href="/admissions#enquiry" tone="green">Ask about {p.short}</Button><Link className="text-link" href={`/programs/${other.slug}`}>Compare with {other.short}</Link></div></div>
       </div></section>
       <ApplyBand />
