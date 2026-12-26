@@ -1,0 +1,683 @@
+{
+ "lecture-halls/written-work-01": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoQAAsAA4BaJQBOgMXrkS4RxbIAAPyMm06VdhM0f+uYyHEGe9mw6GWSyJ3Ry0gKwiT4pT5uhuBABlZv34/Fjuh7Q3ANfEUsgnSSwTAIboycsDluYdSKAAAA"
+ },
+ "lecture-halls/written-work-02": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAQCdASoQAAsAA4BaJQBOgBbQzIhD4AD+W+XiVdK0CzljMmzXMfZ33WXBNcAJWC+sVbGgflaYsvEkpG+F02O470ilorIpe0qKfY/YTm/UeYadIAA="
+ },
+ "lecture-halls/written-work-03": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADQAQCdASoQAAsAA4BaJQBOgBQ7OFAu4AD8hqqfgWgfBFNd3/10lkauNc1nATw3DgvSwoTzNApzOuPNiXLoTS/S5xuv4nS3JsHi9VGXYchvkRRoh2U5I3eCnbIAAA=="
+ },
+ "lecture-halls/written-work-04": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAABwAgCdASoQAAsAA4BaJYwCdH8AGBxjkisq84IAAP5l6UkAsAZJoEnltnpE60BQ8z+ItntLvdsVWSsnPXYTyskeOtampuJCLloQleia29g8ZzPiajCbqzMOhaoAAA=="
+ },
+ "lecture-halls/written-work-05": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAABQAgCdASoQAAsAA4BaJYwCdAYv/vSN1S6SC4AA/rXIve56as90M7Po66igCCkQXUrFNBqCfq4g47DGc417YzVS28CAMMzBhKIhdnuxyK4c3TWiofujEZQQAAA="
+ },
+ "lecture-halls/written-work-06": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAwAgCdASoQAAsAA4BaJYwCdAEN8MHm8AQrAAD+mAglba/8csMD6dgAml9z+EWQ78/Hxr7aT9pazVdhSaNChPRtCuxVYDR+iDKrU57/CjBKCvOwJsAAAA=="
+ },
+ "lecture-halls/projector-session": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAQCdASoQAAsAA4BaJQBOgBe91WsNOAD9+Dm3h6pkqa+vJkPe/DphjfMUUmPCxjaAzmQdoknm9fngN07omxaZz0UZsUvdP0euGzP340AAAA=="
+ },
+ "lecture-halls/taking-notes": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoQAAsAA4BaJQBOj+AB8wyrXsAA4ZPxKGZsrIFI/eQ+jclCw5LVPDyt/JvG6MUcQQCkKS6NuaD6ffvGcEGLX52M86Q8AAAA"
+ },
+ "lecture-halls/infection-control-01": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAwAgCdASoQAAsAA4BaJbACdAED/k+K88ApQAD+3ddGsWgWjtM3gGmY9GgZYXNuSN7ODL2H1m2KCfs/zi5tOpIxOj9kXYDrV6+a7bdftbx0dkVZIF5V74/0uhbIiQJ/xPz4c5aoMAAAAA=="
+ },
+ "lecture-halls/infection-control-02": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAQCdASoQAAsAA4BaJbACdAECtj3onIAA/pXn8/lPFNoDoM6eVGvhHwoK6jV+Ucli8fe+4nhLwjY3sXTXWvOi+kjtnEz6a9GdJIKYafDO/oSCb/l+Kdl8tVN39tZVYfwAAA=="
+ },
+ "lecture-halls/infection-control-03": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwAgCdASoQAAsAA4BaJZgCdAYvXjIDRMuO+AD+ZgKGUE7iHeU5+B21PKs+GFNOXteccHdPgBBX4HlUQYQoeNoWnJW7J+SeEVifumaS49Z1HeNzDH+W+vxp2ztt5U0tAAA="
+ },
+ "lecture-halls/class-discussion-01": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQAgCdASoQAAsAA4BaJQBOgB+F3PejbK6AAP6aV+7nbyqvvR5p52GyCZLX8R9Dsz1G7ykWI8p8vvXtHBprlEx0ySv52Uo9PTnzapBPxWb3kl5bhEVIcACgAAA="
+ },
+ "lecture-halls/class-discussion-02": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQAgCdASoQAAsAA4BaJQBOgCKsJhaAqxyAAP5rnu7S5zsWwfMTHpo/s5xZgexWBBbIas/T6oOMOeA9s3CSvmToIEZx/UcGIlhPMH3+2hIlhMUN0zzPMpyYAAA="
+ },
+ "lecture-halls/class-discussion-03": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAABQAgCdASoQAAsAA4BaJZACdAEQdt2fcK/ucAAA/gQJ7VfdDxjggHSrSSoH+0qhrF9NVV5yACSn5//JmVxvm/g8/b92N/4sPI3Mm9RYCH5JJUl5GzaUdMjmOM0WzKqEYtAAAA=="
+ },
+ "leadership/principal-desk": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoQAAsAA4BaJYwCdADcpy9TOagA/t7dSbS8edeMCMNd2mMxZ1hTeo8tK+b5c2x+jtLTT+EuwlIfaFtViIT3WDodRu3gGwIA"
+ },
+ "leadership/principal-office": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAQCdASoQAAsAA4BaJYwAAl11qACQgAD+xeUrdd98x2rZgxbZCPXCbEf+/qj7YM2NEUHtemviEWappQeJ0ZLz1FhWOnWMImmkyAAA"
+ },
+ "leadership/principal-portrait-01": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAABQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYgAD5GoOFx9ltMNjyEPvAlIAAP3eBTlf+qzkq+86p5calxbPMw3tdJrzsbdDVh/xPeYmOU+z1SqsdbBsMIhdPgUK2lwI3z37H2PgDokrTFCUOGjkVGi83sLcnr9KdgpAu4O0ygf/xBMXvWPy24fDlOtX5a+hOLStnqemSmfn/9C6skgAAA=="
+ },
+ "leadership/principal-speaking-01": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAQCdASoQAAsAA4BaJZgC7AD51kP44sgA/o0x3bQkSZFOfI9Wakm6dlmBwaT4p3d4aCyDaBucDE0HsroM066trGzpy7SyxLDMPWIy46JF4t9nAAA="
+ },
+ "leadership/principal-speaking-02": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoQAAsAA4BaJaAC7ADJxuKeXyaAAP7D+SYxVUww+O1WXdo56wX4VDhamh8ea5GlWC7oA3f3qNUf027SvEWjb82gInlt/bRS86U23CnAAAA="
+ },
+ "leadership/principal-standing": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAQCdASoQAAsAA4BaJZACdADDHwWhx4AA/paZ/hz8RcSHZlrN2xCvnGuJ2rxxwjAD99PCU0/ZVw8XTGrxgHhM9mS0Vn2uoq5aLo+BGK2EJdj65W13pYAA"
+ },
+ "leadership/principal-portrait-02": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAACwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JbACdMoRwACnzQSceoXoa/XqGfdQAAP7EHxk1gI3q/uY5gbTxX5rUIP7fwaXg0wvlrZzSM1SjeEKYm31j58JUFfpNtNMQqTJ9HtjWVKbnclpV0FuBsPq/2FSrkEyIkrQwxygwSuuuPVQZMNzUOP0TxnCJ8gvTaCN0d/wpPXN84ca2Y2Fie73yoblytlonfJVJpOuKMd3twwCbAAA="
+ },
+ "leadership/principal-portrait-03": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAACQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JbACdMoRwFf/gPM4ZqfrUZ/pnDIAA/sQfGTWAjer+5jiySYam40h3Rb+Gs89ZpHAaULR0p22zYRupvkAcCtwR3V1pfs6TS/V4TmcEzkQQDXXkLE5BRX40A/Jm7hbYKj1fIH3KFKWXn17KdyePOApsfCzreWMDwqlhXkp961cqmNg2K7fp/Jpt3K2YLbcD+IDmIqHG2YLoAAAA"
+ },
+ "leadership/principal-at-sign": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoQAAsAA4BaJQBOgBjpaMOzfwAA/rhDecW7pWotKrXTXo8CVyVXF8M2S/qtJLlWncjvZmlFKDBgchd1gLR3CM9Vk11Hw7C9OogIAAAA"
+ },
+ "leadership/principal-campus-01": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoQAAsAA4BaJYgCsAEfTlwbIBAA/vMu0Dpj0urt2DJiayjPdE+YqInFbWRpciCLXQnWnLTTDnVXlebLLbzlQDPYp/NSYtm5YhJOfGCt2AAAAA=="
+ },
+ "leadership/principal-campus-02": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADwAQCdASoQAAsAA4BaJagC7ADc8YiBaYAA/vW5Ph+z/y6MoflVlszvki6orsHeCVFcwhv3o1T4NngS0dopjqb/U8+dtN22BtNy0JZ83DOEQtAgessc2OtTv6gAAA=="
+ },
+ "leadership/principal-campus-03": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAQCdASoQAAsAA4BaJaAC7ADDGvsMcEAA/vWzrH77y2GL1dPR+yvboQSdhdeIXZR6Jpk+T74YPBOPZdl2nFXTUFuyR8FAy7aWqwPnCIWgSApkcjjrU7+oAAA="
+ },
+ "leadership/vice-principal-01": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAADwAwCdASoQABgAPu1Ct1apoqakGAEwHYljAMb1jFjfq6jOUOBcKR/4AP6N7r9iWKMYkjgf19aFll5ZcFZ41bsSz9QfZZGd3atlCHItzKJk+6Adesa9A4w65khQPr4OdS3b7sXXXTIAkKj29aeUMsuD9Cjvox14/P5K7ghQCtAAAA=="
+ },
+ "leadership/vice-principal-02": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAQCdASoQAAsAA4BaJQBdgCDlPxFCXgD+mlWrDUe3z5yLIL1x9MEuJFyboc2B6cZwiKauRKRQROKYp3IDH9tn/FwYd84kLCT5g/Wa2hXe0Kq/Uje/ULzjAAA="
+ },
+ "leadership/vice-principal-03": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwAgCdASoQAAsAA4BaJQBdgCB+dzI9yFBQAAD+0+ZKq9kLC+SRxjUuHTcCaq98BBoWLUmC23ILKEbVIw6Z/fnoDOSMwbs98aSI0s2TlHBh1ECnPOLPTHJcrtf09VoAAAA="
+ },
+ "leadership/vice-principal-04": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAABQBACdASoQABgAPu1kqU4ppaOiMAgBMB2JQBhQBDNkGrHcqTxWZnaHrSigAP6OF5YEnmiIgm0+0MQLVfMY+H8hbdVGvUES1eWumA0MFWK3L0zzPAgnKLMWBBf+TWVnFeAcgigfwTWUOiNS3eNHVSjL37KVSSDo1OB4CkHAQ9mZfLimyocjUozNMzseAb1BC0mNJIZgGxHnaAAA"
+ },
+ "faculty/faculty-desk-01": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoQAAsAA4BaJYgC7AEKplBTn2UAAP7HKzHQwhyCz36XhcXi+eMP3sglgV6xAcD8dD6PNNCc42XOzBDV5s9K04qHeC9JOrU/0clToLxua0gAAA=="
+ },
+ "faculty/faculty-desk-02": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACQAQCdASoQAAsAA4BaJQAAP3whw/AA/uGOpMthtlvCCibDqp5K00sO/YlSfzvtcVVXInZV+HEbiNfLgdxw12mekP78nIU5DxLrQ0gA"
+ },
+ "faculty/faculty-desk-03": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoQAAsAA4BaJQBdgCG8wDF4AGAA/uFHXVr2OzGV0KdFiJBfhUz6bJbtmuQt2fTeZIT/qHuURW2JvSU3wnLORa1NtItxAAQA"
+ },
+ "faculty/faculty-balcony": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADwAQCdASoQAAsAA4BaJbACdG1/ARngcwAA/rVSB48tdCbfPpcaQRp1lxVX+yV3H8rX2ef0CiTt/oW2q2+B8tR8pPp2mFUaPWv9vPdhFw9dK2vuoqY+uL6EiA5bYfDB6+t5NSCxCYOgAA=="
+ },
+ "campus/sims-sign": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAACwAQCdASoQAAsAA4BaJYgCdADtv1bgAPcezENLixcBK+sai680ARyJHyOWnHfPRid0OvgA"
+ },
+ "campus/corridor-01": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQAgCdASoQAAsAA4BaJZgCdAD8F+IQvPYkAPz1aNuJvcg1IV3pk2kepmfast5rwfKsx031JqGlRxM9xW5UeMqpipXSVcIglGNNzvpV8IqmTBLk7rwZcq0svOAAAA=="
+ },
+ "campus/corridor-02": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAQCdASoQAAsAA4BaJZgCdACjgO0owAD9/3Wo+3fSkdcWKtLd7TSeSjli6oGWImlTqxFnkSPufz3g+jy+t+pPqZYYZXR8DzaXw1OXvp0N7YgLAs9yPClyAAA="
+ },
+ "campus/corridor-03": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAwAgCdASoQAAsAA4BaJagCdAEWxiM2hb63AADgFAyHQCFTNtC6AWpHQRfj8rW8nhDLp/Z3n5DxC51mx/Dq9ZVNRfookqQjwqzkR+SKCjzrIGdDDuq4YrvXyfAAAA=="
+ },
+ "mch-lab/pelvis-model-01": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAwAgCdASoQAAsAA4BaJagCdAYuRWKzwZFMAAD4xxOhZKNmS5h2fGgxU6nm2y1XCeb5HJMdMSbZ9cXhCjTjfedC0GtLnM10dwwYxI5gGEdXal2mjMDWrSWPfZbSC4ZB6czSCCVAAAA="
+ },
+ "mch-lab/pelvis-model-02": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAwAgCdASoQAAsAA4BaJQBdgMW+te5PfY1wkAD+pp6XkN9ZQXMzc5pdMpGzelJ8IGXXqRsG0FRU6Zpqvof4OVU2l74y9qSf0pv+JP5OsqnY7+EOnAgTg5LpMAoYJwAD2vwo8AAFaqJwAA=="
+ },
+ "mch-lab/pelvis-model-03": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAwAgCdASoQAAsAA4BaJaACdAEDH+vKQEDQIAD+QDL+xTBOG/dj2hb1iK1Vtv2spdSpzAjlrn3vTzssZw19uonIXnblm6dO6N//2wQxhSO2BqqLGRzM45SjK1dDmwh4gWAAAA=="
+ },
+ "mch-lab/pelvis-model-04": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAQCdASoQAAsAA4BaJaACdACVBWkCawAA/kBQbSIM5tIVu8bLNxWXW+ySM7JMsgkKXqyWZM7UN+Y+sAtPMgffhOCclhUpwx/lfwvQqG5M95AoBc9Idq6HK2G2CoAA"
+ },
+ "mch-lab/pelvis-model-05": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAABwAgCdASoQAAsAA4BaJbACsAYtfqhyUA8AV5YAAP7RRWWhHhzynuiyjqkqP2R8Tfarat461pnM8dDCTrBYBpf7NnOnbzEd1H6Kkry3tAgF+96dd78mxtz9HNZ6QbgtvrpkrICWLKcJEFHimqpGAAAA"
+ },
+ "mch-lab/pelvis-model-06": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAABQAgCdASoQAAsAA4BaJbACdAYuRVnqkNdgvYwA/t0g+jTXftMIp/i2SPUURH8cpLlgwhaVPqDh5pJm2Q1qn83mpOxIdr2GRFCbQVCQD07mOaWH6i6lhfDrTrKcPVR17DzFqqsz9RCnoAAA"
+ },
+ "mch-lab/pelvis-model-07": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQAgCdASoQAAsAA4BaJbACdAD2PgJfWcgAAP7zXZBJ6a7ouS+dJ0QtSaplMfjofpK5ZxL6EU6jmy3JYug57j8TZ7Sh2v3AD3x7RXbjN4Yp0LsGnFdM9yZxNwAAAA=="
+ },
+ "mch-lab/pelvis-model-08": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAABQAgCdASoQAAsAA4BaJbACdAEPh3i7AFdzYeAA/vNdkEnPR2zXAFvcO6lqujtBLXiSKsBQcz99cse8jkKqCxPV/bjMAEqX7rCV78niUx2DTiunUYlZUZ8cAAA="
+ },
+ "mch-lab/pelvis-model-09": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAQAgCdASoQAAsAA4BaJYgCdAEK3/56aScAAP7u5vSTSdvj6XFSHlVk02yk9IDvLZ11eHhavsMoZ2rnDtcytkp1izGob7ROWZme5oTQaDUnctfGKdcO84RmhpY+zbjh7qsAAA=="
+ },
+ "mch-lab/circle-01": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAQAgCdASoQAAsAA4BaJbACdAC6ivJEjrgAAP2cuIBUjboljnbphXLb3tMzBZfh10R6hioI9hf3vXQJmnTYOcVgMMHrqEoswj7aMq0tpmOxfOHiwXq65ZwxSyVsuccTD+sxLAAA"
+ },
+ "mch-lab/circle-02": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAQCdASoQAAsAA4BaJagCdADR1P3A0TwA/nkY8D5aotBf5q5i41Q0rYoEAw1NhaSs336lGO/hXfxEy9FO/pfordMz0XllIcvEdxYs4MazlPdO3hTlXp4Txc44kM96YwAAAA=="
+ },
+ "mch-lab/circle-03": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAABQAgCdASoQAAsAA4BaJaACdAYub1N/fr3h/HQA/uU6USg1F0H2c3y1MqJKTR1vZHha18dUOUPpnp2NOGB5OCbQSKC0C7rZdX/0G9e5HWHEw5QldPeF6PfWhwLVwAuGpxQg4LajfMj56ssgAAA="
+ },
+ "mch-lab/fetal-skull-01": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAQAgCdASoQAAsAA4BaJaACdAD8H1ZXFEf4AP7a1S0GNqVsyLlwQWBHt+2cPYIXUPMKQU7EBLUKoir7gwW8H9ora6NuW5vhi4WI2JYzakf1WUPX4slYgC3jkxORi2o9BWm+erLIAAA="
+ },
+ "mch-lab/fetal-skull-02": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAwAgCdASoQAAsAA4BaJbACdAEWUt1zgMgnbAD+ic07vFOFKO2DkpY+z4ZHfds0gL0kmC0Y/U1HROeVSVEhTFH5pFgWmoWsyBdzIlCZVBMlFVexcUiIJEzoViBrBlW2ca86EaMWJxcdAAAA"
+ },
+ "mch-lab/fetal-skull-03": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoQAAsAA4BaJbACdAC6CH9NUPxAAP7zSqbzBFvHBxUUtRx/+LISFQdkKGXFqfVNwFIrOL5ylsPnn8c34hX+FWzBeuLkwANMHwUqvXtSIAA="
+ },
+ "mch-lab/palpation-01": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAQAgCdASoQAAsAA4BaJbACdAYtK/PtWYEAAMxVR5PCubF4IyFkwqRj+BhIIA+vxO4MM79P+7ck52/TmsSSAMv03r4R6ava/Cn3PbTUnpHTkJJ4An3M5oD5eg1VX9/Sl3KT44RSvMsAAA=="
+ },
+ "mch-lab/palpation-02": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADwAQCdASoQAAsAA4BaJbACdAD6wWTgNAAA/j3m+yneu5ZvMcdROTq3TDPCqKcEAFF5MJgy2qxq+1zPP7lAllGGbceEwMNtP4px/nX0LB6TchCHFe4FxdBXcMkqVD6QZbbHbxm1EovwHKAAAAA="
+ },
+ "mch-lab/ward-01": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAACwAQCdASoQAAsAA4BaJQBWABUmucUwAPYatqu9v5dkAyLInj4YNn0bfXJI26/miYyXe7MBxL2lm0tLPOruU+wMA/iY55lFQBrV1d71MsH4KkjRbNPErZAA"
+ },
+ "mch-lab/ward-02": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAQCdASoQAAsAA4BaJYgCsACvADzogADN0t5cJBTmybZeoelcalw/+riYcg5r1aanQX74PKPMjNWzf5NuKG7LZprW7jA+0fW0jE92DxgcY1njnbwvAbqAwAA="
+ },
+ "child-health-lab/ward": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoQAAsAA4BaJQBOgB0j6VcQAAD7l6hBOUXWxIO0ZJ3oIIENnPqhUrtiLUprkmMDP0eZvejYaf712HacDhHXAAAA"
+ },
+ "child-health-lab/newborn-weighing": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAQAgCdASoQAAsAA4BaJbACsAD0ueN3hzcAAP5KANiJKlPce/r9Wkjb1HeN9oVjJr0hpbHlR4nV8aMtEcC8+QJWZa7cT7lEjMAbOSIPG3jmmacvkwPljoZghsQAQwtt6FbmklpzYAA="
+ },
+ "child-health-lab/newborn-handling": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAQAgCdASoQAAsAA4BaJbACdAD6GQvA1wYAAP4+U9g7a08l5uk96o+amCjAbQd+X2SUXsFAOBwfqTmNVaP/7COf3zzC6p1nM0Cy/QJVC/o+urSZ64ZwDev3wDIvIewtu7pec1kvvD/BAAAA"
+ },
+ "child-health-lab/newborn-assessment-01": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAwAgCdASoQAAsAA4BaJbACdADdlBpfazS5wAD2ogsCFeg5fFaEkpH6IkG57B9nJFSomIFVIa17YxcZzjqLQjjVb10ysbueAOm6GXB91dZJ1MbKa7TYG3hS0qwGL33ol4m45nbyQAA="
+ },
+ "child-health-lab/newborn-assessment-02": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAABQAgCdASoQAAsAA4BaJbACdAEUpBYL8vWPmrAA/bQquTVN7d3RYm0Ug8X4/qIZH5Vc2WEJF4zYJQrb7h2AIuxxJPcAx8rhdQ1nzphurluCLvx5rq0k0QmdObbpeIcAAAA="
+ },
+ "child-health-lab/newborn-assessment-03": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQAgCdASoQAAsAA4BaJbACdAEPAf1RnzGkAP5M4elPelImBL1Dh7y1ysQcaNZt/92cCWARf5HZviu5LsYrd4QBJjYV8HJ/vKZG4t6TnjsWkV0zjzXW2SKRGQoIMo6gAAA="
+ },
+ "child-health-lab/newborn-assessment-04": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAQAgCdASoQAAsAA4BaJbACdAD7dQV/BpUAAP5MP+h4J/6yoBayljszTp0Zb06DB4YYC8IsWeVq1uYEo7TmEXBGkn9L5UGfZSqIZvMi0w2jxEATNx4MwQ2Cx0oT+mbeRIAAAA=="
+ },
+ "child-health-lab/newborn-assessment-05": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAQAgCdASoQAAsAA4BaJbACdAYulj8P7S3gAP5MP+iMzYldXRY8iSb7wRaIryC89ubKAaIAk5dFFhh/6tBOKBOjc5AGK3USLNtyFzcQPINPBy6M0YXHg5SIeSrnIAambedvwAAA"
+ },
+ "child-health-lab/newborn-measuring": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADQAQCdASoQAAsAA4BaJbACdAELzsghgAD+2aVcTi9XJtgmvqyaw5kUtIShUigxw88vUGOdnX+7ByK/RAiIuWbz0ZXqjDegyhTtWCDbBsE+qra4sdLgsg59b3fWKIAKTwkizzXL8prCmb3Yth0yinE1gAA="
+ }
+}
