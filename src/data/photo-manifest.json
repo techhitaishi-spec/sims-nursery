@@ -86,7 +86,8 @@
   "widths": [
    640,
    1080,
-   1600
+   1600,
+   2400
   ],
   "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAwAgCdASoQAAsAA4BaJbACdAED/k+K88ApQAD+3ddGsWgWjtM3gGmY9GgZYXNuSN7ODL2H1m2KCfs/zi5tOpIxOj9kXYDrV6+a7bdftbx0dkVZIF5V74/0uhbIiQJ/xPz4c5aoMAAAAA=="
  },
@@ -460,7 +461,8 @@
   "widths": [
    640,
    1080,
-   1600
+   1600,
+   2400
   ],
   "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAABQAgCdASoQAAsAA4BaJbACdAEPh3i7AFdzYeAA/vNdkEnPR2zXAFvcO6lqujtBLXiSKsBQcz99cse8jkKqCxPV/bjMAEqX7rCV78niUx2DTiunUYlZUZ8cAAA="
  },
@@ -662,7 +664,8 @@
   "widths": [
    640,
    1080,
-   1600
+   1600,
+   2400
   ],
   "blur": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADQAQCdASoQAAsAA4BaJbACdAELzsghgAD+2aVcTi9XJtgmvqyaw5kUtIShUigxw88vUGOdnX+7ByK/RAiIuWbz0ZXqjDegyhTtWCDbBsE+qra4sdLgsg59b3fWKIAKTwkizzXL8prCmb3Yth0yinE1gAA="
  },

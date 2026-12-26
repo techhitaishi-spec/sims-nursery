@@ -49,7 +49,7 @@ strong { font-weight: 650; }
 .foil::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--lattice); filter: brightness(0.25); opacity: 0.1; pointer-events: none; }
 .foil em { color: var(--espresso-800); background: none; -webkit-text-fill-color: currentColor; }
 /* Scooped corners, like an engraved plaque. Browsers without corner-shape show round corners. */
-.btn, .tile, .deck article, .deck article > div, .program-card, .program-row-photo, .scene-photo, .scene-copy, .frame-view, .frame::before, .journey-photo, .activity-trio img, .trio-door, .contact-place, .form, .documents, .course-intro dl, .years, .practicals article, .story li, .spots-photo, .team figure, .award, .award::after, .founder-photo, .founder-photo img, .founder-photo::after, .page-hero-frame, .header, .menu, .mosaic button, .tabs button, .aim-photo, .hero-motto, .foil-frame { corner-shape: scoop; }
+.btn, .tile, .deck article, .deck article > div, .program-card, .program-row-photo, .scene-photo, .scene-copy, .frame-view, .frame::before, .journey-photo, .activity-trio img, .trio-door, .contact-place, .form, .documents, .course-intro dl, .years, .practicals article, .story li, .spots-photo, .team figure, .award, .award::after, .founder-photo, .founder-photo img, .founder-photo::after, .page-hero-frame, .header, .menu, .mosaic button, .tabs button, .aim-photo, .foil-frame { corner-shape: scoop; }
 .cream { background: var(--cream); }
 .row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.85rem; }
 .center { text-align: center; } .center .btn { margin-top: 2.5rem; }

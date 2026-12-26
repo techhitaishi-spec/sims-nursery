@@ -7,7 +7,7 @@
 {"file":"APPU0953","slug":"lecture-halls/written-work-06","cat":"lecture-halls","alt":"A lecturer explaining a point to a full lecture hall","gallery":false},
 {"file":"APPU9791","slug":"lecture-halls/projector-session","cat":"lecture-halls","alt":"Nursing students in rose scrubs taking notes during a projector session"},
 {"file":"APPU9792","slug":"lecture-halls/taking-notes","cat":"lecture-halls","alt":"Nursing students reading and writing at long desks"},
-{"file":"APPU9797","slug":"lecture-halls/infection-control-01","cat":"lecture-halls","alt":"A lecturer teaching infection control at the blackboard"},
+{"file":"APPU9797","slug":"lecture-halls/infection-control-01","hero":true,"cat":"lecture-halls","alt":"A lecturer teaching infection control at the blackboard"},
 {"file":"APPU9798","slug":"lecture-halls/infection-control-02","cat":"lecture-halls","alt":"An infection control class seen from the back of the room","gallery":false},
 {"file":"APPU9799","slug":"lecture-halls/infection-control-03","cat":"lecture-halls","alt":"A lecturer addressing nursing students during an infection control class"},
 {"file":"APPU9800","slug":"lecture-halls/class-discussion-01","cat":"lecture-halls","alt":"A lecturer in discussion with a full class of nursing students"},
@@ -44,7 +44,7 @@
 {"file":"APPU9764","slug":"mch-lab/pelvis-model-05","cat":"mch-lab","alt":"A lecturer pointing out landmarks on a pelvis model","gallery":false},
 {"file":"APPU9765","slug":"mch-lab/pelvis-model-06","cat":"mch-lab","alt":"A lecturer turning a pelvis model to show its structure","gallery":false},
 {"file":"APPU9766","slug":"mch-lab/pelvis-model-07","cat":"mch-lab","alt":"Close view of a lecturer tracing a pelvis model with a pointer","gallery":false},
-{"file":"APPU9767","slug":"mch-lab/pelvis-model-08","cat":"mch-lab","alt":"A lecturer explaining the pelvis model to students in the foreground"},
+{"file":"APPU9767","slug":"mch-lab/pelvis-model-08","hero":true,"cat":"mch-lab","alt":"A lecturer explaining the pelvis model to students in the foreground"},
 {"file":"APPU9768","slug":"mch-lab/pelvis-model-09","cat":"mch-lab","alt":"Side view of a lecturer holding a pelvis model"},
 {"file":"APPU9769","slug":"mch-lab/circle-01","cat":"mch-lab","alt":"Nursing students standing in a half circle around the lecturer in the MCH Lab"},
 {"file":"APPU9770","slug":"mch-lab/circle-02","cat":"mch-lab","alt":"Nursing students watching a demonstration in the MCH Lab","hero":true,"gallery":false},
@@ -64,6 +64,6 @@
 {"file":"APPU9787","slug":"child-health-lab/newborn-assessment-03","cat":"child-health-lab","alt":"A lecturer explaining newborn care to a small group","gallery":false},
 {"file":"APPU9788","slug":"child-health-lab/newborn-assessment-04","cat":"child-health-lab","alt":"Students listening during a newborn care practical"},
 {"file":"APPU9789","slug":"child-health-lab/newborn-assessment-05","cat":"child-health-lab","alt":"A small group practical on newborn measurements","gallery":false},
-{"file":"APPU9790","slug":"child-health-lab/newborn-measuring","cat":"child-health-lab","alt":"A student and lecturer measuring a newborn manikin together"},
+{"file":"APPU9790","slug":"child-health-lab/newborn-measuring","hero":true,"cat":"child-health-lab","alt":"A student and lecturer measuring a newborn manikin together"},
 {"file":"founder-portrait","slug":"leadership/founder-portrait","cat":"leadership","alt":"Dr. B. Siva Sireesha, Founder, Secretary and Correspondent of the SIMS Group of Institutions","gallery":false}
 ]

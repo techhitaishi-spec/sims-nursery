@@ -11,7 +11,7 @@ export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 const shots = [
   { word: "Learn", name: "Lecture halls", photo: "lecture-halls/infection-control-01", focus: "50% 30%" },
-  { word: "Heal", name: "Newborn care", photo: "child-health-lab/newborn-measuring", focus: "44% 40%" },
+  { word: "Heal", name: "Newborn care", photo: "child-health-lab/newborn-measuring", focus: "33% 40%" },
   { word: "Lead", name: "Midwifery", photo: "mch-lab/pelvis-model-08", focus: "50% 40%" },
 ];
 const rooms = [
@@ -30,12 +30,12 @@ export default function Home() {
   return (
     <>
       <HomeHero
-        shots={shots.map((x, i) => ({ word: x.word, name: x.name, photo: <Photo slug={x.photo} focus={x.focus} priority={i === 0} sizes="(max-width: 1000px) 100vw, 58vw" /> }))}
-        heading={<><h1><span className="hero-sims" data-enter="top">SIMS</span> <span className="hero-name" data-enter="left">College of Nursing</span></h1><p className="hero-line" data-enter="left">Where care becomes a calling</p></>}
+        shots={shots.map((x, i) => ({ word: x.word, name: x.name, photo: <Photo slug={x.photo} focus={x.focus} priority={i === 0} sizes="(max-width: 700px) 130vw, max(100vw, 150vh)" /> }))}
+        heading={<h1><span className="hero-sims" data-enter="top">SIMS</span> <span className="hero-name" data-enter="left">College of Nursing</span></h1>}
       >
-        <p className="hero-text" data-enter="bottom">B.Sc Nursing and GNM in Guntur, taught by hand and by heart.</p>
+        <p className="hero-line" data-enter="right">Where care becomes a calling</p>
+        <p className="hero-text" data-enter="right">B.Sc Nursing and GNM in Guntur, taught by hand and by heart.</p>
         <div className="row" data-enter="bottom"><Button href="/admissions#enquiry">Apply for {site.intake}</Button><Button href="/programs" tone="ghost" icon="book">Explore programs</Button></div>
-        <ul className="hero-facts" data-enter="bottom">{programs.map((p) => <li key={p.slug}><Link href={`/programs/${p.slug}`}><b>{p.years}</b><span>{p.short}<small>years</small></span></Link></li>)}</ul>
       </HomeHero>
 
       <section className="founder foil" aria-labelledby="founder-name"><div className="wrap founder-in">
